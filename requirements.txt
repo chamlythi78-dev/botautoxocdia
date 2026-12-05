@@ -1,0 +1,6 @@
+aiogram==3.13.1
+playwright==1.48.0
+ddddocr==1.5.6
+opencv-python-headless==4.10.0.84
+pillow==10.4.0
+numpy==1.26.4
