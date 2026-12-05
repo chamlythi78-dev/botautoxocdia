@@ -15,8 +15,8 @@ from aiogram.fsm.state import State, StatesGroup
 from playwright.async_api import async_playwright
 
 # ================= CẤU HÌNH HỆ THỐNG =================
-BOT_TOKEN = "YOUR_TELEGRAM_BOT_TOKEN"
-ADMIN_ID = 123456789  # Thay bằng Telegram ID của bạn
+BOT_TOKEN = "9027845625:AAHOpmd2azCeuVAuBH-ALRvcsgFz4Agiffw"
+ADMIN_ID =  9220244280 # Thay bằng Telegram ID của bạn
 GAME_URL = "https://play.xocdia88.news"
 HEADLESS = False  # Để False để dễ theo dõi & căn chỉnh tọa độ lần đầu
 
